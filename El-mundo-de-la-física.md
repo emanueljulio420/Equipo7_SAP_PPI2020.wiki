@@ -2,7 +2,7 @@ Autores
 * Duvan Bedoya
 * Simon Echavarria
 * Emanuel Julio
-* Daniela vega  
+* Daniela Vega  
 
 
 
