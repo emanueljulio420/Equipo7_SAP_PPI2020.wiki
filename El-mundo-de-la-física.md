@@ -1,6 +1,8 @@
-# Physicis mundi 
-  
-##  2. diagrama de espina de pescado
+Autores
+* Duvan Bedoya
+* Simon Echavarria
+* Emanuel Julio
+* Daniela vega  
 
 
 
