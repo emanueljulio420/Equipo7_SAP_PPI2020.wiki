@@ -1,7 +1,7 @@
 # El mundo de la física 
 
 ## DIAGRAMA DE ESPINA DE PESCADO
-
+![](https://docs.google.com/document/d/1sRlbgLjWBEsLQssdY91L3cKv1zOTRbhvzcM-Jniy_Jw/edit)
 ## DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA
 
 La dificultad de aprendizaje en la materia física del grado décimo, es causado por la falta de
