@@ -1,6 +1,6 @@
 # El mundo de la física 
 
-## Espina de pescado
+## DIAGRAMA DE ESPINA DE PESCADO
 
 ## DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA
 
