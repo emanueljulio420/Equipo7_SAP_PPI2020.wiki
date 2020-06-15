@@ -28,7 +28,9 @@ clase normal de colegio.
 
 PERSONAS QUE USARÍAN EL SISTEMA:
 estudiantes y profesores
+
 PERSONAS INTERESADAS EN EL SISTEMA:
 ministerio de educación
+
 ENTIDADES:
 colegios
