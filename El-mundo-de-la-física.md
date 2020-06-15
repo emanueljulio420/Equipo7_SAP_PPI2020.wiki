@@ -23,3 +23,7 @@ repasar y estudiar algunos de los temas vistos en clase de una forma didáctica 
 materia a diferencia de cuando estamos en una clase es que acá no hay nota ni presiones
 nuestro producto le ayuda a practicar de una manera diferente y más divertida que una
 clase normal de colegio.
+
+### DESCRIPCIÓN DE LOS INTERESADOS: 
+
+https://github.com/emanueljulio420/Equipo-7_PPI_2020.wiki.git
