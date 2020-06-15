@@ -1,4 +1,4 @@
-# Autores
+ # Autores
 
 * Duvan Bedoya
 * Simon Echavarria
@@ -14,3 +14,5 @@ La dificultad de aprendizaje en la materia física del grado décimo, es causado
 interés o atención, el no asistir a clases, la falta de explicación por parte del maestro, entre
 otros, En base a esto se crea una herramienta capaz de reforzar los conceptos básicos de
 lo "aprendido" en clase.
+
+### descripción visión del producto
