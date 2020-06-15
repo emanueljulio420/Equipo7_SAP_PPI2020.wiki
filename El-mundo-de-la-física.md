@@ -26,4 +26,9 @@ clase normal de colegio.
 
 ### DESCRIPCIÓN DE LOS INTERESADOS: 
 
-https://github.com/emanueljulio420/Equipo-7_PPI_2020.wiki.git
+PERSONAS QUE USARÍAN EL SISTEMA:
+estudiantes y profesores
+PERSONAS INTERESADAS EN EL SISTEMA:
+ministerio de educación
+ENTIDADES:
+colegios
