@@ -1,11 +1,4 @@
-# El mundo de la física
-
-# Autores
-
-* Duvan Bedoya
-* Simon Echavarria
-* Emanuel Julio
-* Daniela Vega  
+# El mundo de la física 
 
 # Espina de pescado
 
