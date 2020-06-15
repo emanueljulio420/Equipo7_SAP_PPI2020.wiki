@@ -15,4 +15,11 @@ interés o atención, el no asistir a clases, la falta de explicación por parte
 otros, En base a esto se crea una herramienta capaz de reforzar los conceptos básicos de
 lo "aprendido" en clase.
 
-### descripción visión del producto
+###  VISIÓN DEL PRODUCTO
+
+Es una aplicación para los estudiantes de 10 de la institución que tienen que problemas
+para la materia de física, tiene como nombre run to victory y es una app que permitirá
+repasar y estudiar algunos de los temas vistos en clase de una forma didáctica de esta
+materia a diferencia de cuando estamos en una clase es que acá no hay nota ni presiones
+nuestro producto le ayuda a practicar de una manera diferente y más divertida que una
+clase normal de colegio.
