@@ -1,4 +1,6 @@
- # Autores
+# El mundo de la física
+
+# Autores
 
 * Duvan Bedoya
 * Simon Echavarria
@@ -6,6 +8,8 @@
 * Daniela Vega  
 
 # Espina de pescado
+
+
 
 
 ### DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA
