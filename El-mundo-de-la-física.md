@@ -35,4 +35,4 @@ ministerio de educación
 ENTIDADES:
 colegios
 
-![](IMG_20200606_151101614)
+
