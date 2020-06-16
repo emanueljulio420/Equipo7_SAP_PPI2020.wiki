@@ -5,7 +5,7 @@
 ![](https://github.com/emanueljulio420/Equipo-7_PPI_2020/blob/master/Sin%20t%C3%ADtulo.png)
 ### DECLARACIÓN DE LA SITUACIÓN DEL PROBLEMA
 
-La dificultad de aprendizaje en la materia física del grado décimo, es causado por la falta de interés o atención, el no asistir a clases, la falta de explicación por parte del maestro, entre otros, con base a esto se crea una herramienta capaz de reforzar los conceptos básicos de lo "aprendido" en clase.
+La dificultad de aprendizaje en la materia física cuando se ingresa al año décimo, es causado por la falta de interés o atención, el no asistir a clases, la falta de explicación por parte del maestro, entre otros, con base a esto se crea una herramienta capaz de reforzar los conceptos básicos de lo "aprendido" en clase.
 
 ###  VISIÓN DEL PRODUCTO
 
