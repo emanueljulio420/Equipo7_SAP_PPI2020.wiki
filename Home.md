@@ -2,7 +2,7 @@
 
 ## Resumen
 
-Elaborar una app que ayude a mejorar el rendimiento de la materia física a partir de procesos fáciles y con una buena ayuda gráfica, la app tendrá ayudas explicativas dándole conceptos básicos y formulas, para que el usuario pueda entender con mas facilidad lo que va hacer.
+Elaborar una app que ayude a mejorar el rendimiento de la materia física a partir de procesos fáciles y con una buena ayuda gráfica, la app tendrá ayudas explicativas dándo conceptos básicos y formulas, para que el usuario pueda entender con mas facilidad lo que va hacer.
 ## Autores 
 
 * Duvan Bedoya
