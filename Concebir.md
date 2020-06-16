@@ -26,7 +26,7 @@ colegios
 
 ## VALIDACIONES DE USUARIOS
 
-1. luis guillermo lopez/  mestro de fisica de la intitucion eductiva SADEP
+1. luis guillermo lopez/  maestro de fisica de la intitucion eductiva SADEP
 
 2. Sandra correa /acudiente de la institucion educativa SADEP
 
