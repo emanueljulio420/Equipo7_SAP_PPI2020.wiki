@@ -22,5 +22,8 @@ ministerio de educación
 ENTIDADES:
 colegios
 
+## VALIDACIONES DE USUARIOS
+
+1. luis guillermo lopez/  mestro de fisica de la intitucion eductiva SADEP
 
 
