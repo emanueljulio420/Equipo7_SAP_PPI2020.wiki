@@ -9,7 +9,7 @@ La dificultad de aprendizaje en la materia física del grado décimo, es causado
 
 ###  VISIÓN DEL PRODUCTO
 
-Es una pagina web para los estudiantes de 10 de la institución que tienen que problemas para la materia de física, tiene como nombre "El mundo de la física" y es una página web que permitirá repasar y estudiar algunos de los temas vistos en clase de una forma didáctica de esta materia a diferencia de cuando estamos en una clase es que acá no hay nota ni presiones nuestro producto le ayuda a practicar de una manera diferente y más divertida que una clase normal de colegio.
+Es una pagina web para los estudiantes de 10 de la institución que tienen que problemas para la materia de física, tiene como nombre "El mundo de la física" y es una página web que permitirá repasar y estudiar algunos de los temas vistos en clase de una forma didáctica de esta materia, el sistema calificara las respuestas dadas por cada estudiante y le dará los resultados al final de cada nivel
 
 ![](https://github.com/emanueljulio420/Equipo-7_PPI_2020/blob/master/vision.png)
 
