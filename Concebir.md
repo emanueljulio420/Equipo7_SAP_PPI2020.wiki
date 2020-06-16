@@ -11,7 +11,7 @@ La dificultad de aprendizaje en la materia física cuando se ingresa al año dé
 
 Es un juego para los estudiantes de décimo de la institución Educativa SADEP, que tienen problemas con el aprendizaje de la materia de física. Tiene como nombre "El mundo de la física", esta app permitirá repasar y estudiar algunos de los temas vistos en clase de una forma didáctica y diferente a lo habitual en un salón de clases, en el sistema se calificarán las respuestas dadas por cada participante y se le dará los resultados al final de cada prueba realizada en todo nivel, mostrando las preguntas equivocadas y las  acertadas para que el usuario tenga conocimiento de sus fallos y pueda corregirlos.
 
-![](https://github.com/emanueljulio420/Equipo-7_PPI_2020/blob/master/vision.png)
+
 
 ### DESCRIPCIÓN DE LOS INTERESADOS: 
 
