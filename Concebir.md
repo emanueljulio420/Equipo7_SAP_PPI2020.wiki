@@ -30,4 +30,12 @@ colegios
 
 2. Sandra correa /acudiente de la institucion educativa SADEP
 
+3. esteban correa/ estudiante de la intitucion educativa SADEP
+
+4. Maria cecilia Jimenes/acudiente de la intitucion educativa SADEP
+
+5. ferney echavarria / acudiente de la intitucion SADEP
+
+6. juliana castro/ estudiante de la instutucion SADEP
+
 
