@@ -27,5 +27,5 @@ colegios
 
 ## VALIDACIONES DE USUARIOS
 
-
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/validaciones.png)
 
