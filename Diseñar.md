@@ -1,3 +1,4 @@
-# Prototipo sucio
-# Validación de los usuarios 
-# 
+# Prototipo sucio o de baja fidelidad.
+# Historias de Usuario y Criterios de Aceptación
+# Mapa de Historia de Usuarios
+# Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.
