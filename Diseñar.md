@@ -3,5 +3,12 @@
 https://marvelapp.com/prototype/74j7daf/screen/70804454
 
 ## Historias de Usuario y Criterios de Aceptación
+
+1. como usuario deseo tener un registro para ingresar al sistema y utilizar las funciones del mismo.
+2. como usuario deseo ver el resultado de las pruebas realizadas 
+3. como profesor deseo poderme registrar 
+4. como usuario, deseo que mi cuenta y procedimiento quede guardado.
+5. como profesor deseo acceder al programa para  mirar el seguimiento de los estudiantes
+
 ## Mapa de Historia de Usuarios
 ## Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.
