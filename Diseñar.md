@@ -2,7 +2,7 @@
 
 https://marvelapp.com/prototype/74j7daf/screen/70804454
 
-## prototipo de media fidelidad
+# Prototipo de media fidelidad
 
 https://wireframe.cc/pro/pp/2bbdb6e2b361369
 
