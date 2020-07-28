@@ -2,7 +2,7 @@
 
 https://marvelapp.com/prototype/74j7daf/screen/70804454
 
-# Prototipo de media fidelidad
+####  Prototipo de media fidelidad
 
 https://wireframe.cc/pro/pp/2bbdb6e2b361369
 
@@ -14,7 +14,7 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 4. Como usuario quiero que mi cuenta y procedimiento quede guardado para poder verlos después.
 5. Como profesor quiero acceder al programa para  mirar el seguimiento de los estudiantes
 
-### Criterios de Aceptación
+## Criterios de Aceptación
 
 1. Como  usuario de una cuenta necesito que se me permita registrarme en el  sistema para que me guarde el progreso
 2. Como programador  de una cuenta necesito que ingresar al sistema para que me permita ver si esta bien hecho 
