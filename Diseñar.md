@@ -12,15 +12,15 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 2. Como un alumno quiero ser evaluado para ver el resultado de los niveles realizados.
 3. Como un profesor quiero registrarme para poder revisar los resultados a los alumnos que ingresen. 
 4. Como un alumno quiero que mi cuenta y procedimiento quede guardado para poder verlos después.
-5. Como profesor quiero acceder al programa para  mirar el seguimiento de los estudiantes
+5. Como profesor quiero reorganizar la información errónea de los alumnos para mejorar su aprendizaje.
 
 ## Criterios de Aceptación
 
 1. como alumno necesito que se me permita entrar al sistema para llevar un seguimiento de mi proceso.
-2. Como alumno necesito  
-3. Como profesor necesito la opción del registro para ver los resultados de los estudiantes.
-4. Como usuario necesito
-5. Como usuario necesito 
+2. Como alumno necesito acceder a mi progreso para saber si estoy mejorando mi aprendizaje. 
+3. Como profesor necesito la opción del registro para ver los progresos de los estudiantes que me eligieron como asesor.
+4. Como alumno necesito tener un registro permanente para no tener que ingresar datos personales y numéricos nuevamente. 
+5. Como profesor necesito tener la opción de modificar información para corregir el aprendizaje de los alumnos.   
 
 ## Mapa de Historia de Usuarios
 ## Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.
