@@ -8,17 +8,17 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 
 ## Historias de Usuario
 
-1. Como usuario quiero tener un registro para ingresar al sistema y utilizar las funciones del mismo.
-2. Como usuario quiero para ver el resultado de las pruebas realizadas 
-3. Como profesor quiero para poderme registrar 
+1. Como un alumno quiero tener un registro para ingresar al sistema y utilizar las funciones del mismo.
+2. Como un alumno quiero ser evaluado para ver el resultado de los niveles realizados.
+3. Como un profesor quiero  registrarme para poder revisar los resultados a los alumnos que ingresen. 
 4. Como usuario quiero que mi cuenta y procedimiento quede guardado para poder verlos después.
 5. Como profesor quiero acceder al programa para  mirar el seguimiento de los estudiantes
 
 ## Criterios de Aceptación
 
-1. Como  usuario de una cuenta necesito que se me permita registrarme en el  sistema para que me guarde el progreso
-2. Como programador  de una cuenta necesito que ingresar al sistema para que me permita ver si esta bien hecho 
-3. Como usuario necesito entrar  al sistema para poder ver mis resultados de pruebas realizadas anteriormente
+1. como alumno necesito que se me permita entrar al sistema para llevar un seguimiento de mi proceso.
+2. Como alumno necesito  
+3. Como profesor necesito la opción del registro 
 4. Como usuario del programa necesito aprender con el sistema para mejorar mis resultados 
 5. Como usuario necesito reorganizar la información errónea para que el aprendizaje de los estudiantes que estén utilizando la aplicación sea más efectiva.
 
