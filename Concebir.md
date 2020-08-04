@@ -18,6 +18,9 @@ ministerio de educación
 
 ENTIDADES:
 colegios
+
+https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-07-28%20at%203.34.20%20PM.jpeg
+
 ###  VISIÓN DEL PRODUCTO
 
 Es un juego para los estudiantes de décimo de la institución Educativa SADEP, que tienen problemas con el aprendizaje de la materia de física. Tiene como nombre "El mundo de la física", esta app permitirá repasar y estudiar algunos de los temas vistos en clase de una forma didáctica y diferente a lo habitual en un salón de clases, en el sistema se calificarán las respuestas dadas por cada participante y se le dará los resultados al final de cada prueba realizada en todo nivel, mostrando las preguntas equivocadas y las  acertadas para que el usuario tenga conocimiento de sus fallos y pueda corregirlos.
