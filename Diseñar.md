@@ -20,4 +20,26 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
    - Necesito tener la opción de modificar información para corregir el aprendizaje de los alumnos.   
 
 ## Mapa de Historia de Usuarios
+
+  <table>
+            <tr>
+                <td> ingresar usuario y contraseña </td>
+                <td> registrarce </td>
+                <td> agregar tu nombre de perfil </td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td> llenar los campos </td>
+                <td> dar click en registrar </td>
+                <td> rellenar los campos </td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td> guardar la cuenta  </td>
+                <td> eliminar la cuenta </td>
+                <td> recupear cuenta </td>
+            </tr>
+    </table>
 ## Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.
