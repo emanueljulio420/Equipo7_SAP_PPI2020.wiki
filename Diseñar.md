@@ -22,8 +22,7 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 ## Mapa de Historia de Usuarios
 ## flujo de tareas por historia de usuario
  
-   
-    <table>
+  <table>
          <tr class="ji">
                 <style type="text/css">
                     .ji {
@@ -53,7 +52,7 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
                       color: black;
                       background-color: greenyellow }
                     </style>
-                <td> REALIZA </td>
+                <td> HACE </td>
                 <td> llenar los campos </td>
                 <td> dar click en registrar </td>
                 <td> rellenar los campos </td>
