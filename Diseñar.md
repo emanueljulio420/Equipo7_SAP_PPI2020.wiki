@@ -23,7 +23,7 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 ## flujo de tareas por historia de usuario
  <table>
          <tr class="ji">
-                <style type="text/css">
+                <style>
                     .ji {
                       color: black;
                       background-color: rgb(37, 175, 255) }
