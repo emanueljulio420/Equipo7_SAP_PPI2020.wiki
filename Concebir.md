@@ -19,7 +19,15 @@ ministerio de educación
 ENTIDADES:
 colegios
 
-![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/primero.png )
+ ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/primero.png )
+
+ ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/casi-casi-penultimo.png )
+
+ ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/casi-penultimo.png )
+
+ ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/penultimo.png )
+
+ ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/ultimo.png )
 
  ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/WhatsApp%20Image%202020-07-28%20at%203.34.20%20PM.jpeg)
 
