@@ -10,14 +10,7 @@ La dificultad de aprendizaje en la materia física cuando se ingresa al año dé
 
 ### DESCRIPCIÓN DE LOS INTERESADOS: 
 
-PERSONAS QUE USARÍAN EL SISTEMA:
-estudiantes y profesores
 
-PERSONAS INTERESADAS EN EL SISTEMA:
-ministerio de educación
-
-ENTIDADES:
-colegios
 
  ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/primero.png )
 
