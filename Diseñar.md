@@ -21,49 +21,5 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 
 ## Mapa de Historia de Usuarios
 ## flujo de tareas por historia de usuario
-   <table>
-            <tr class="ji">
-                <style type="text/css">
-                    .ji {
-                      color: black;
-                      background-color: rgb(37, 175, 255) }
-                    </style>
-                <td> ingresar usuario y contraseña </td>
-                <td> registrarce </td>
-                <td> agregar tu nombre de perfil </td>
-                <td> buscar las pruebas </td>
-                <td> esperar los resultados </td>
-                <td> guardar </td>
-                <td></td>
-            </tr>
-            <tr class="o" >
-                 <style type="text/css">
-                    .o {
-                      color: black;
-                      background-color: greenyellow }
-                    </style>
-                <td> llenar los campos </td>
-                <td> dar click en registrar </td>
-                <td> rellenar los campos </td>
-                <td> click en pruebas </td>
-                <td> filtrar resultados </td>
-                <td> dar click en guardar proceso </td>
-                <td>  </td>
-                <td>  </td>
-            </tr>
-            <tr class="p">
-                <style type="text/css">
-                    .p {
-                      color: black;
-                      background-color: orangered }
-                    </style>
-                <td> guardar la cuenta  </td>
-                <td> eliminar la cuenta </td>
-                <td> recupear cuenta </td>
-                <td> </td>
-                <td> </td>
-                <td> gusrdar para que los profesores puedan ver el proceso </td>
-                
-            </tr>
-    </table>
+   
 ## Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.
