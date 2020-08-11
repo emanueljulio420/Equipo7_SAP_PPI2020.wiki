@@ -21,15 +21,7 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 
 ## Mapa de Historia de Usuarios
 ## flujo de tareas por historia de usuario
- <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-  
-</head>
-<body>
+ 
    
     <table>
          <tr class="ji">
@@ -103,5 +95,3 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
                 
             </tr>
     </table>
-</body>
-</html>
