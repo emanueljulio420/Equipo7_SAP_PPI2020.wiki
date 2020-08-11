@@ -18,8 +18,11 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
    - Necesito tener un registro permanente para no tener que ingresar datos personales 
 5. Como profesor quiero reorganizar la información errónea de los alumnos para mejorar su aprendizaje.
    - Necesito tener la opción de modificar información para corregir el aprendizaje de los alumnos.   
+## cuadro de objetos
 
 ## Mapa de Historia de Usuarios
+
+
 ## flujo de tareas por historia de usuario
  
   <table>
@@ -95,4 +98,4 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
             </tr>
     </table>
 
-## cuadro de objetos
+
