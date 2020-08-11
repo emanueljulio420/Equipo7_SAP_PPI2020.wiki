@@ -21,9 +21,11 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 
 ## Mapa de Historia de Usuarios
 ## flujo de tareas por historia de usuario
- <table>
+ <body>
+   
+    <table>
          <tr class="ji">
-                <style>
+                <style type="text/css">
                     .ji {
                       color: black;
                       background-color: rgb(37, 175, 255) }
@@ -93,4 +95,4 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
                 
             </tr>
     </table>
-
+</body>
