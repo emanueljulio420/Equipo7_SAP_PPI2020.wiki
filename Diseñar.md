@@ -20,6 +20,7 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
    - Necesito tener la opción de modificar información para corregir el aprendizaje de los alumnos.   
 ## Cuadro de objetos
 
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/objetos.png)
 
 ## Mapa de Historia de Usuarios
 
