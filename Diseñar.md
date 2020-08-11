@@ -21,5 +21,65 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 
 ## Mapa de Historia de Usuarios
 ## flujo de tareas por historia de usuario
+ <table>
+         <tr>
+                
+                <td> VISUALIZA</td>
+                <td> ingresar usuario y contraseña </td>
+                <td> registrarce </td>
+                <td> agregar tu nombre de perfil </td>
+                <td> buscar las pruebas </td>
+                <td> esperar los resultados </td>
+                <td> guardar </td>
+                <td> ingresar como profesor </td>
+                <td> registrarce como profesor </td>
+                <td> correo y contraseña </td>
+                <td> modal de felicitaciones </td>
+                <td> botón de siguiente o de ok  </td>
+                <td> botón de guardado </td>
+                <td> lista de alumnos </td>
+                <td> información y notas de los alumnos  </td>
+                <td> errores de los alumnos </td>
+            </tr>
+            <tr >
+                
+                <td> REALIZA </td>
+                <td> llenar los campos </td>
+                <td> dar click en registrar </td>
+                <td> rellenar los campos </td>
+                <td> click en pruebas </td>
+                <td> filtrar resultados </td>
+                <td> dar click en guardar proceso </td>
+                <td> llenar los campos </td>
+                <td> dar click en siguiente </td>
+                <td> dar click en perfil </td>
+                <td> leer </td>
+                <td> click en siguiente </td>
+                <td> click en guardar </td>
+                <td> click detalles </td>
+                <td> click para ver detalles de la información de los alumnos </td>
+                <td> corregir la información errónea </td>
+            </tr>
+            <tr>
+                
+               <td>  </td>
+               <td> guardar la cuenta  </td>
+                <td> eliminar la cuenta </td>
+                <td> recupear cuenta </td>
+                <td> </td>
+                <td> </td>
+                <td> guardar para que los profesores puedan ver el proceso </td>
+                <td> guarda la cuenta </td>
+                <td> eliminar cuenta </td>
+                <td> recuperar cuenta </td>
+                <td>  </td>
+                <td>  </td>
+                <td> guardar procesos </td>
+                <td> muestra los de peor rendimiento primero </td>
+                <td> dar consejo </td>
+                <td> guardar los cambios </td>
+                
+            </tr>
+    </table>
    
 ## Implementar prototipo de alta fidelidad enfocándose en la navegabilidad y usabilidad.
