@@ -19,6 +19,9 @@ ministerio de educación
 ENTIDADES:
 colegios
 
+
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/commit/3d6f520b83c49a1cb15422d9dffd77489afeff09)
+
 ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/commit/3d6f520b83c49a1cb15422d9dffd77489afeff09)
 
 ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/commit/3d6f520b83c49a1cb15422d9dffd77489afeff09)
