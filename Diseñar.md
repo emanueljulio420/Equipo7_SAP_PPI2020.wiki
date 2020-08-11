@@ -23,6 +23,7 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/objetos.png)
 
 ## Mapa de Historia de Usuarios
+https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0Tkio/edit#gid=0
 
 
 ## flujo de tareas por historia de usuario
