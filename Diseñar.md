@@ -94,3 +94,5 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
                 
             </tr>
     </table>
+
+## cuadro de objetos
