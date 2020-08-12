@@ -28,7 +28,7 @@ https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0T
 
 ## flujo de tareas por historia de usuario
  
- <table>
+<table>
          <tr class="ji">
                 <style type="text/css">
                     .ji {
@@ -51,6 +51,7 @@ https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0T
                 <td> modal de felicitaciones </td>
                 <td> botón de siguiente o de ok  </td>
                 <td> botón de guardado </td>
+                <td>  </td>
                 <td>  </td>
                 <td> lista de alumnos </td>
                 <td> información y notas de los alumnos  </td>
@@ -79,6 +80,7 @@ https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0T
                 <td> click en siguiente </td>
                 <td> click en guardar </td>
                 <td>  </td>
+                <td>  </td>
                 <td> click detalles </td>
                 <td> click para ver detalles de la información de los alumnos </td>
                 <td> corregir la información errónea </td>
@@ -99,15 +101,16 @@ https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0T
                 <td> guardar para que los profesores puedan ver el proceso </td>
                 <td>  </td>
                 <td> guarda la cuenta </td>
-                <td> eliminar cuenta </td>
+                 <td> eliminar cuenta </td>
                 <td> recuperar cuenta </td>
                 <td>  </td>
                 <td>  </td>
                 <td> guardar procesos </td>
+                <td>   </td>
+                <td>  </td>
                 <td> muestra los de peor rendimiento primero </td>
                 <td> dar consejo </td>
                 <td> guardar los cambios </td>
                 
             </tr>
     </table>
-
