@@ -99,7 +99,6 @@ https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0T
                 <td> guardar para que los profesores puedan ver el proceso </td>
                 <td>  </td>
                 <td> guarda la cuenta </td>
-                
                 <td> eliminar cuenta </td>
                 <td> recuperar cuenta </td>
                 <td>  </td>
