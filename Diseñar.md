@@ -52,7 +52,6 @@ https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0T
                 <td> botón de siguiente o de ok  </td>
                 <td> botón de guardado </td>
                 <td>  </td>
-                <td>  </td>
                 <td> lista de alumnos </td>
                 <td> información y notas de los alumnos  </td>
                 <td> errores de los alumnos </td>
