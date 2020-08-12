@@ -80,7 +80,6 @@ https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0T
                 <td> click en siguiente </td>
                 <td> click en guardar </td>
                 <td>  </td>
-                <td>  </td>
                 <td> click detalles </td>
                 <td> click para ver detalles de la información de los alumnos </td>
                 <td> corregir la información errónea </td>
