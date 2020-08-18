@@ -12,6 +12,9 @@
    - Necesito tener la opción de modificar información para corregir el aprendizaje de los alumnos.   
 
 ## Mapa de Historia de Usuarios
+
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/mapa.png)
+
 https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0Tkio/edit#gid=0
 
 ## Prototipo sucio o de baja fidelidad.
