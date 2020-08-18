@@ -10,9 +10,6 @@
    - Necesito tener un registro permanente para no tener que ingresar datos personales 
 5. Como profesor quiero reorganizar la información errónea de los alumnos para mejorar su aprendizaje.
    - Necesito tener la opción de modificar información para corregir el aprendizaje de los alumnos.   
-## Cuadro de objetos
-
-![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/objetos.png)
 
 ## Mapa de Historia de Usuarios
 https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0Tkio/edit#gid=0
@@ -24,6 +21,12 @@ https://marvelapp.com/prototype/74j7daf/screen/70804454
 ## prototipo de media fidelidad
 
 https://wireframe.cc/pro/pp/2bbdb6e2b361369
+
+## Validación de prototipo 
+
+## Cuadro de objetos
+
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/objetos.png)
 
 ## flujo de tareas por historia de usuario
  
