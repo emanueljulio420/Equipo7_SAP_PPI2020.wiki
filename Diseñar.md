@@ -1,11 +1,3 @@
-## Prototipo sucio o de baja fidelidad.
-
-https://marvelapp.com/prototype/74j7daf/screen/70804454
-
-## prototipo de media fidelidad
-
-https://wireframe.cc/pro/pp/2bbdb6e2b361369
-
 ## Historias de Usuario y criterios de aceptacon
 
 1. Como un alumno quiero tener un registro para ingresar al sistema y utilizar las funciones del mismo.
@@ -25,6 +17,13 @@ https://wireframe.cc/pro/pp/2bbdb6e2b361369
 ## Mapa de Historia de Usuarios
 https://docs.google.com/spreadsheets/d/1jfAICDZTYDt5Ty-72FwBJR-3hM5yNJBPBBKW4Z0Tkio/edit#gid=0
 
+## Prototipo sucio o de baja fidelidad.
+
+https://marvelapp.com/prototype/74j7daf/screen/70804454
+
+## prototipo de media fidelidad
+
+https://wireframe.cc/pro/pp/2bbdb6e2b361369
 
 ## flujo de tareas por historia de usuario
  
