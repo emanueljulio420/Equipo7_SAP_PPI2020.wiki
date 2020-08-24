@@ -23,6 +23,10 @@ https://marvelapp.com/prototype/74j7daf/screen/70804454
 
 https://wireframe.cc/pro/pp/2bbdb6e2b361369
 
+## Prototipo de alta fidelidad.
+
+https://marvelapp.com/prototype/500f2ie/screen/72196866
+
 ## Validación de prototipo 
 
 ## Cuadro de objetos
