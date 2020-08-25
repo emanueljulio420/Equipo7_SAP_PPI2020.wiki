@@ -35,8 +35,31 @@ https://marvelapp.com/prototype/500f2ie/screen/72196866
 
 ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/objetos.png)
 
-## flujo de tareas por historia de usuario
+## Flujo de tareas por historia de usuario
  
+### Historia de Usuario # 1
+
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/h1.png)
+ 
+### Historia de Usuario # 2
+
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/h2.png)
+ 
+### Historia de Usuario # 3
+
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/h3.png)
+ 
+### Historia de Usuario # 4
+
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/h4.png)
+ 
+### Historia de Usuario # 5
+
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/h5.png)
+
+
+
+
 <table>
          <tr class="ji">
                 <style type="text/css">
