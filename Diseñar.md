@@ -29,6 +29,8 @@ https://marvelapp.com/prototype/500f2ie/screen/72196866
 
 ## Validación de prototipo 
 
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/cinco-usuarios.png)
+
 ## Cuadro de objetos
 
 ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/objetos.png)
