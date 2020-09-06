@@ -1,1 +1,4 @@
-l
+- Implementar el fontend de las funcionalidades
+- diseño de bases de datos
+- tableros de scrum de cada uno de los cuadrantes abordados
+- reporte de wakatime de cada uno de los estudiantes de PPI
