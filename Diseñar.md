@@ -29,7 +29,7 @@ https://marvelapp.com/prototype/500f2ie/screen/72196866
 
 ## Validación de prototipo 
 
-![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/cinco-usuarios.png)
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/cinco-usuarios.png)
 
 ## Cuadro de objetos
 
@@ -39,21 +39,21 @@ https://marvelapp.com/prototype/500f2ie/screen/72196866
  
 ### Historia de Usuario # 1
 
-![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/h1.png)
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/h1.png)
  
 ### Historia de Usuario # 2
 
-![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/h2.png)
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/h2.png)
  
 ### Historia de Usuario # 3
 
-![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/h3.png)
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/h3.png)
  
 ### Historia de Usuario # 4
 
-![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/h4.png)
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/h4.png)
  
 ### Historia de Usuario # 5
 
-![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/h5.png)
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/h5.png)
 
