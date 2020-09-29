@@ -1,5 +1,5 @@
 - Implementar el fontend de las funcionalidades
-- diseño de bases de datos
+- modelo relacional
 
 
 ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/si.png)
