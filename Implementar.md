@@ -1,7 +1,7 @@
 
 ## Modelo relacional
 
-![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/epa.jpeg)
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/base.png)
 
 ## Diagrama entidad-relacion
 
