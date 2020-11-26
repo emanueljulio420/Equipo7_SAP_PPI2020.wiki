@@ -13,7 +13,7 @@
 
 ## Mapa de Historia de Usuarios
 
-![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/mapa.png)
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imgenes/mapa.png)
 
 ## Prototipo sucio o de baja fidelidad.
 
