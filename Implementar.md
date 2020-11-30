@@ -15,3 +15,5 @@
 ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/metodoGet.jpeg)
 
 ![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/metodo-post.jpeg)
+
+![](https://github.com/emanueljulio420/Equipo7_SAP_PPI2020/blob/master/Imagenes/metodos.jpeg)
